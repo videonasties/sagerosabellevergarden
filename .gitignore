@@ -1,0 +1,9 @@
+node_modules/
+_site/
+src/site.css
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+npm-debug.log*

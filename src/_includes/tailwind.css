@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .site-page {
+    @apply min-h-screen bg-[#17251f] text-[#d3ded2];
+    background-image:
+      linear-gradient(
+        to bottom,
+        rgb(16 26 24 / 45%),
+        rgb(16 26 24 / 25%),
+        rgb(16 26 24 / 55%)
+      ),
+      url("/media/pathway-landing/bafkreihjioz2vcgir5fjpblg3rh7ejk5lwpptirtfcnuaud4hhl7urpuh4.webp");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .landing-page {
+    @apply flex items-center justify-center px-6 py-16;
+  }
+
+  .landing-page__title {
+    @apply animate-arrive max-w-full text-center;
+    @apply font-serif font-normal leading-tight tracking-wide text-[#c8d8c6];
+    @apply text-5xl drop-shadow-[0_2px_18px_rgba(0,0,0,0.55)];
+    @apply sm:text-6xl md:text-7xl lg:text-8xl;
+  }
+
+  .forward-section {
+    @apply flex min-h-screen items-center justify-center px-6 py-24;
+  }
+
+  .forward-section__content {
+    @apply w-full max-w-3xl text-center;
+  }
+
+  .forward-section__title {
+    @apply mb-8 font-serif text-5xl font-normal tracking-wide text-[#c8d8c6];
+    @apply sm:text-6xl md:text-7xl;
+  }
+
+  .forward-section__copy {
+    @apply mx-auto max-w-2xl text-lg leading-relaxed sm:text-xl;
+  }
+
+  @media (max-width: 1023px) {
+    .experience-section {
+      @apply min-h-0 flex-col gap-8 py-16;
+    }
+
+    .experience-section > .forward-section__content,
+    .experience-section > .forward-section__copy,
+    .experience-section > .image-section__frame {
+      @apply w-full;
+    }
+  }
+
+  .image-section {
+    @apply flex min-h-screen items-center justify-center px-6 py-24;
+  }
+
+  .image-section__frame {
+    @apply w-full max-w-3xl overflow-hidden rounded-xl border border-[#c8d8c6]/30 shadow-2xl;
+  }
+
+  .image-section__image {
+    @apply block h-auto w-full;
+  }
+
+  .scroll-reveal {
+    transition:
+      opacity 800ms ease-out,
+      transform 800ms ease-out;
+  }
+
+  .scroll-reveal.is-pending {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+
+  .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .scroll-reveal--delayed {
+    transition-delay: 120ms;
+  }
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-arrive {
+  animation: arrive 1.2s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+
+  .scroll-reveal {
+    transition: none;
+    transform: none;
+  }
+}
