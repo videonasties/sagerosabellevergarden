@@ -28,3 +28,11 @@ The generated static site is written to `_site/`. Deploy the contents of that
 directory to a static web host. Generated output, installed dependencies, and
 the compiled `src/site.css` file are intentionally excluded from Git; the build
 recreates them from the tracked source files.
+
+## GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` builds the site and deploys
+`_site/` to GitHub Pages whenever changes are pushed to `main`. In the
+repository's **Settings → Pages**, set the build and deployment source to
+**GitHub Actions**. The first successful workflow run publishes the site; later
+pushes to `main` update it automatically.
