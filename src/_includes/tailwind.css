@@ -12,7 +12,7 @@
         rgb(16 26 24 / 25%),
         rgb(16 26 24 / 55%)
       ),
-      url("/media/pathway-landing/bafkreihjioz2vcgir5fjpblg3rh7ejk5lwpptirtfcnuaud4hhl7urpuh4.webp");
+      url("./media/pathway-landing/bafkreihjioz2vcgir5fjpblg3rh7ejk5lwpptirtfcnuaud4hhl7urpuh4.webp");
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
@@ -122,3 +122,4 @@
     transform: none;
   }
 }
+

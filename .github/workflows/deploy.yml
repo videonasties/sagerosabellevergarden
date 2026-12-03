@@ -34,8 +34,8 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Build 11ty site
-        run: npx @11ty/eleventy --pathprefix=${{ steps.pages.outputs.base_path }}
+      - name: Build Tailwind CSS and 11ty site
+        run: npm run build:css && npx @11ty/eleventy --pathprefix=${{ steps.pages.outputs.base_path }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
