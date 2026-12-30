@@ -40,7 +40,7 @@ window.SITE = {
     "girlblogger",
     "web design 4 ever",
     "☾ night owl ☽",
-    "made with notepad",
+    "made in VScode",
     "✧ hand coded ✧",
     "no ai slop",
     "photography ♡ poetry",
