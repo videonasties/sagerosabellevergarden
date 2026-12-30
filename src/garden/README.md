@@ -57,16 +57,29 @@ redraw themselves. On phones the map becomes a tappable list automatically.
 ## Adding your work
 
 1. Put image files in `assets/photos/` (e.g. `01.jpg`) and `assets/shots/` (e.g. `01.png`).
+   The wall loads **thumbnails** from `assets/photos/small/` (720px) and only pulls the
+   full-size file from `assets/photos/` (1600px) when someone opens the lightbox.
+   Run photos through any resizer to make both; keep each full file around 100–400 KB.
 2. Open `content.js` and add an entry to the matching list:
 
 ```js
 photos: [
-  { src: "assets/photos/01.jpg", title: "cold morning", caption: "35mm, january", ratio: 0.75 },
-  { src: "assets/photos/02.jpg", title: "kitchen light", caption: "digital", ratio: 1.33 },
+  { group: "photos", ratio: 0.75, src: "assets/photos/01.jpg", thumb: "assets/photos/small/01.jpg",
+    title: "cold morning", caption: "35mm, january" },
+  { group: "edits",  ratio: 0.56, src: "assets/photos/02.jpg", thumb: "assets/photos/small/02.jpg",
+    title: "snowfield", caption: "edit — ffxiv" },
 ],
 ```
 
-`ratio` is height ÷ width: `0.75` tall, `1` square, `1.33` wide.
+`ratio` is height ÷ width: `0.75` tall, `1` square, `1.33` wide — take it from the real file
+so nothing squashes. `group` is what the filter chips above the wall use (`photos`, `edits`,
+or anything new — a new value gets its own chip automatically).
+
+**The order is the composition.** The wall is CSS columns (4 on desktop, 2 on phone) and
+columns fill top to bottom, so with 20 items the first five make column one, the next five
+column two, and so on. The current wall is hung so each column reads day → dusk → night →
+the edits at the bottom, and the total heights of the four columns are balanced
+(≈3.0, 2.96, 2.98, 2.82 × column width).
 Leave a list empty and it renders generated abstract placeholder art, so the site never
 looks broken while you fill it in — those are clickable too, so you can feel the lightbox
 before you have real images.
