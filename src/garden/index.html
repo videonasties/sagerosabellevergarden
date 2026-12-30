@@ -360,6 +360,8 @@
   .svc h3{font-family:var(--serif);font-weight:400;font-size:27px;letter-spacing:-.03em;color:var(--ink)}
   .svc .price{font-family:var(--sil);font-size:clamp(26px,3.6vw,34px);color:var(--hot);
     text-shadow:2px 2px 0 rgba(0,0,0,.6);line-height:1}
+  .svc .price .was{font-size:.45em;color:var(--dim-2);text-decoration:line-through;text-shadow:none;margin-left:.35em;vertical-align:middle}
+  .svc .fnote{font-family:var(--sil);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--acid);margin-top:4px}
   .svc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
   .svc li{font-size:15px;color:#cfc3e6;padding-left:20px;position:relative;line-height:1.4}
   .svc li:before{content:"✧";position:absolute;left:0;top:0;color:var(--ice);font-size:14px}
@@ -721,7 +723,7 @@
     <span class="sec-num">03</span>
     <div>
       <h2>work with <em>me</em></h2>
-      <p>I build small, fast, secure websites for people who have something to show. Fixed scope, fixed price, no mystery invoices.</p>
+      <p>I build small, fast, secure websites for people who have something to show. Fixed scope, fixed price, no mystery invoices. <b>Founding rate: the first three builds go out at the lower price, in exchange for a testimonial and permission to show the work.</b></p>
     </div>
   </div>
 
@@ -1156,7 +1158,8 @@
     var li = (s.items || []).map(function(x){ return '<li>' + x + '</li>'; }).join('');
     d.innerHTML = '<div class="tag">' + (s.tag || '') + '</div>'
       + '<h3>' + s.name + '</h3>'
-      + '<div class="price">' + s.price + '</div>'
+      + '<div class="price">' + s.price + (s.was ? ' <s class="was">' + s.was + '</s>' : '') + '</div>'
+      + (s.note ? '<div class="fnote">' + s.note + '</div>' : '')
       + '<ul>' + li + '</ul>'
       + '<div class="time">' + (s.time || '') + '</div>';
     sg.appendChild(d);

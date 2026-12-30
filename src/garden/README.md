@@ -108,8 +108,10 @@ runs the GitHub Actions workflow and publishes it.
 
 The site is the shopfront. The money is in two doors:
 
-1. **Client builds**: `services` in `content.js` quotes $1,500 (The Launch), $3,500 (The
-   Studio) and $120/mo (The Care Plan). The Care Plan is the compounding one.
+1. **Client builds**: `services` in `content.js` quotes the founding rate $895 (The Launch)
+   and $2,200 (The Studio) with the list price struck through ($1,500 / $3,500), and $99/mo
+   (The Care Plan, list $120). The Care Plan is the compounding one. Founding closes after
+   three builds; see `../pricing-notes.md`.
 2. **Templates**: the four Site Lab concepts sell as-is, $49 to $149 each.
 
 The unfair advantage: a security engineer who builds sites. "Fast, clean, doesn't get

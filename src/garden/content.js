@@ -164,7 +164,9 @@ window.SITE = {
   services: [
     {
       name: "The Launch",
-      price: "$1,500",
+      price: "$895",
+      was: "$1,500",
+      note: "founding rate · first three builds",
       tag: "one-page site",
       time: "2 weeks",
       items: [
@@ -177,7 +179,9 @@ window.SITE = {
     },
     {
       name: "The Studio",
-      price: "$3,500",
+      price: "$2,200",
+      was: "$3,500",
+      note: "founding rate · first three builds",
       tag: "full site",
       time: "4 weeks",
       featured: true,
@@ -192,7 +196,9 @@ window.SITE = {
     },
     {
       name: "The Care Plan",
-      price: "$120/mo",
+      price: "$99/mo",
+      was: "$120/mo",
+      note: "founding clients · first twelve months",
       tag: "retainer",
       time: "ongoing",
       items: [
