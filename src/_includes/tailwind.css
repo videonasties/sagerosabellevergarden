@@ -30,6 +30,12 @@
     @apply sm:text-6xl md:text-7xl lg:text-8xl;
   }
 
+  .landing-page__enter {
+    @apply font-serif text-lg tracking-wide text-[#c8d8c6]/75 sm:text-xl;
+    @apply underline decoration-[#c8d8c6]/25 underline-offset-8;
+    @apply transition-colors duration-300 hover:text-[#eaf3e8] hover:decoration-[#c8d8c6]/70;
+  }
+
   .forward-section {
     @apply flex min-h-screen items-center justify-center px-6 py-24;
   }
