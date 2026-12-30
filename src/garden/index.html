@@ -445,7 +445,10 @@
   .cstage .star{position:absolute;width:2px;height:2px;background:#f2e9d2;border-radius:50%;animation:tw 3.6s ease-in-out infinite}
   @keyframes tw{50%{opacity:.06}}
 
-  .ccenter{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(86px,11vw,140px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;text-align:center;z-index:2}
+  .ccenter{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(86px,11vw,140px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;text-align:center;z-index:2;text-decoration:none;color:inherit;cursor:pointer;transition:transform .25s}
+  .ccenter:hover{transform:translate(-50%,-50%) scale(1.06)}
+  .ccenter:hover .lens{border-color:#ffedb2;box-shadow:inset 0 0 30px rgba(232,214,167,.26), 0 0 44px rgba(218,191,117,.4)}
+  .ccenter:hover strong{color:#fff6d8}
   .lens{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(220,207,171,.5);
     background:radial-gradient(circle at 36% 30%, rgba(231,218,179,.16), rgba(150,133,91,.04) 35%, rgba(12,12,11,.85) 76%);
     box-shadow:inset 0 0 26px rgba(214,192,127,.1), 0 0 32px rgba(218,191,117,.12);animation:breath 5.5s ease-in-out infinite}
@@ -809,7 +812,7 @@
     <span class="sec-num">05</span>
     <div>
       <h2>the <em>web</em></h2>
-      <p>everywhere else i am on the internet, strung together with thread. hover a node to light it up; click to open it in a new tab.</p>
+      <p>everywhere else i am on the internet, strung together with thread. hover a node to light it up; click to open it in a new tab. the lens in the middle opens the full map.</p>
     </div>
     <div class="right"><p class="mono" style="color:var(--dim-2)">five nodes · one girl</p></div>
   </div>
@@ -820,10 +823,10 @@
       <svg class="threads" id="threads" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg>
       <div class="annot a1" aria-hidden="true">stars glazed in silk white.<br>stars glaring evil light.</div>
       <div class="annot a2" aria-hidden="true">moons from other worlds, drifting.<br>an altar baptized in the forest cold.</div>
-      <div class="ccenter">
-        <div class="lens"></div>
-        <div class="ccopy"><strong id="cc-title">you are here</strong><span id="cc-sub">hover a node ♡</span></div>
-      </div>
+      <a class="ccenter" href="sage-web-index.html" aria-label="open the full map of my sites">
+        <span class="lens"></span>
+        <span class="ccopy"><strong id="cc-title">you are here</strong><span id="cc-sub">click for the full map</span></span>
+      </a>
     </div>
     <div class="cnote">
       <span><em id="epigraph"></em> <span id="epigraph-by" style="opacity:.65"></span></span>
@@ -1005,7 +1008,7 @@
         main.classList.remove('hot'); glint.classList.remove('hot');
         var t = document.getElementById('cc-title'), sb = document.getElementById('cc-sub');
         if (t) t.textContent = 'you are here';
-        if (sb) sb.textContent = 'hover a node ♡';
+        if (sb) sb.textContent = 'click for the full map';
       });
       a.addEventListener('focus', function(){
         main.classList.add('hot'); glint.classList.add('hot');
