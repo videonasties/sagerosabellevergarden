@@ -30,8 +30,8 @@ window.SITE = {
     now: {
       mood: "feral but polite",
       listening: "the same song 41 times",
-      reading: "my own drafts, critically",
-      drinking: "something iced",
+      reading: "don quixote again",
+      drinking: "protein slop",
     },
   },
 
