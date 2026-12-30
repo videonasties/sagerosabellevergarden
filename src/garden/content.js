@@ -82,7 +82,7 @@ window.SITE = {
     { group: "edits",  ratio: 0.50, src: "assets/photos/07.jpg", thumb: "assets/photos/small/07.jpg",
       title: "the moon, softened", caption: "edit: the same frame as 03, drowned in bloom" },
     { group: "edits",  ratio: 0.65, src: "assets/photos/16.jpg", thumb: "assets/photos/small/16.jpg",
-      title: "i'm sorry i wasn't a better person", caption: "edit · ffxiv, purple" },
+      title: "little sisters go to heaven", caption: "edit · ffxiv, purple" },
 
     /* ---- column 2 ------------------------------------------------------ */
     { group: "photos", ratio: 0.75, src: "assets/photos/02.jpg", thumb: "assets/photos/small/02.jpg",
@@ -92,7 +92,7 @@ window.SITE = {
     { group: "photos", ratio: 0.56, src: "assets/photos/03.jpg", thumb: "assets/photos/small/03.jpg",
       title: "moon through clouds", caption: "bare branches in frame" },
     { group: "edits",  ratio: 0.56, src: "assets/photos/11.jpg", thumb: "assets/photos/small/11.jpg",
-      title: "snowfield, pink", caption: "edit · ffxiv, a word in the sky" },
+      title: "goodbye", caption: "edit · ffxiv, post stormblood" },
     { group: "edits",  ratio: 0.53, src: "assets/photos/19.jpg", thumb: "assets/photos/small/19.jpg",
       title: "in the trees", caption: "edit · double exposure" },
 
@@ -104,9 +104,9 @@ window.SITE = {
     { group: "photos", ratio: 0.59, src: "assets/photos/12.jpg", thumb: "assets/photos/small/12.jpg",
       title: "moon and spire", caption: "night" },
     { group: "edits",  ratio: 0.56, src: "assets/photos/18.jpg", thumb: "assets/photos/small/18.jpg",
-      title: "please let me feel that whirling light", caption: "edit · night village" },
+      title: "forever", caption: "edit · night at gridania housing" },
     { group: "edits",  ratio: 0.52, src: "assets/photos/21.jpg", thumb: "assets/photos/small/21.jpg",
-      title: "the woods, glitched", caption: "edit · green dither" },
+      title: "the woods", caption: "edit · green dither" },
 
     /* ---- column 4 ------------------------------------------------------ */
     { group: "photos", ratio: 0.56, src: "assets/photos/04.jpg", thumb: "assets/photos/small/04.jpg",
