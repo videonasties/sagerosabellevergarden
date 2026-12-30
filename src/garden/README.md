@@ -1,8 +1,10 @@
 # Sage Evergarden: a personal site, hand coded
 
-Photographs taped to the wall, a notebook of poems, a live "Site Lab" of four website
-concepts, a constellation of the other sites, and a guestbook. Indie-web styling: tiled
-stars, retro windows, scanlines, blinkies, visitor counter, sparkle trail, 88x31 buttons.
+Photographs taped to the wall, a live "Site Lab" of four website concepts, a constellation
+of the other sites, and a guestbook. Indie-web styling: tiled stars, retro windows,
+scanlines, blinkies, visitor counter, sparkle trail, 88x31 buttons.
+
+*(The poems section is switched off for now; see "Things to know".)*
 
 ## Files
 
@@ -85,6 +87,8 @@ looks broken while you fill it in.
   `index.html` if you ever want it gone.
 - **Fragments** (the screenshots strip) is switched off for now: the section and its styles
   are removed from `index.html`, and `shots` in `content.js` is ignored.
+- **Poems** is switched off for now too: the section, its styles and its JS are removed and
+  `poems` in `content.js` is ignored. The Verso demo in the Site Lab keeps its sample poem.
 - **Colours and fonts** all live in `:root` at the top of `index.html`. `--hot` is the pink,
   `--violet`, `--ice`, `--acid` are the accents, and `--serif`, `--sil`, `--vt`, `--hand`
   are the four typefaces.
