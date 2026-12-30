@@ -1,5 +1,3 @@
-Put your screenshots in this folder (png/jpg/webp), then list them in ../../content.js:
+The "fragments" section is switched off for now, so this folder is not used at the moment.
 
-  { src: "assets/shots/01.png", title: "Warm light, bad UI", caption: "what I noticed" }
-
-These show up in the "Fragments" section — UI you liked, UI you hated, small things worth pointing at.
+If it comes back: put screenshots here (png/jpg/webp) and list them in ../../content.js under `shots`.

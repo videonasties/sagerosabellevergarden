@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sage Evergarden</title>
-<meta name="description" content="Sage Evergarden — photographs, poems, and a lab of website ideas. A hand-coded personal site.">
+<meta name="description" content="Sage Evergarden: photographs, poems, and a lab of website ideas. A hand-coded personal site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Shadows+Into+Light&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -286,7 +286,7 @@
   .demo.on{display:flex;flex-direction:column;animation:demoIn .4s cubic-bezier(.2,.8,.2,1)}
   @keyframes demoIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 
-  /* demo A — Aperture (photographer) */
+  /* demo A: Aperture (photographer) */
   .demo.a{background:#08080a;color:#f0ece4;padding:22px 26px;position:relative}
   .demo.a .img{position:absolute;inset:0;z-index:0;background:linear-gradient(140deg,#1b1a22,#3a2a2a 45%,#0b0b0c 100%);opacity:.9}
   .demo.a .img:after{content:"";position:absolute;inset:0;background:radial-gradient(500px 400px at 70% 30%,rgba(255,90,54,.28),transparent 60%),linear-gradient(transparent 55%,rgba(0,0,0,.85))}
@@ -296,7 +296,7 @@
   .demo.a h3 em{font-style:italic;color:#ff5a36}
   .demo.a .bot{display:flex;justify-content:space-between;font:500 10px var(--type);letter-spacing:.16em;text-transform:uppercase;color:#9a958a;padding-top:18px}
 
-  /* demo B — Verso (poetry journal) */
+  /* demo B: Verso (poetry journal) */
   .demo.b{background:#f2ece1;color:#1a1a18;padding:26px clamp(20px,6vw,80px);font-family:var(--serif)}
   .demo.b .top{display:flex;justify-content:space-between;font:500 9.5px var(--type);letter-spacing:.2em;text-transform:uppercase;color:#7a7468}
   .demo.b h3{margin:26px 0 4px;font-weight:400;font-style:italic;font-size:clamp(30px,5vw,54px);letter-spacing:-.03em}
@@ -304,7 +304,7 @@
   .demo.b p{margin:0;font-size:clamp(15px,2vw,21px);line-height:1.55;max-width:38ch}
   .demo.b p:first-of-type:first-letter{float:left;font-size:3.5em;line-height:.82;padding:6px 12px 0 0;color:#b03a1f}
 
-  /* demo C — Gridline (studio) */
+  /* demo C: Gridline (studio) */
   .demo.c{background:#ebe8e1;color:#101010;padding:22px 26px;font-family:var(--type)}
   .demo.c .top{display:flex;justify-content:space-between;font:600 10px var(--sil);letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #101010;padding-bottom:10px}
   .demo.c .big{display:flex;gap:30px;padding:22px 0;border-bottom:1px solid rgba(16,16,16,.25)}
@@ -315,7 +315,7 @@
   .demo.c li b{font-weight:700}
   .demo.c li em{font-style:normal;font-family:var(--type);font-size:10.5px;color:#6a6a64}
 
-  /* demo D — Signal (security / tech) */
+  /* demo D: Signal (security / tech) */
   .demo.d{background:#07120c;color:#b9f5cf;padding:22px 26px;font-family:var(--vt);font-size:19px;letter-spacing:.01em}
   .demo.d .top{display:flex;gap:10px;font-family:var(--sil);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:#3f8f5c;padding-bottom:16px;border-bottom:1px solid #143a22}
   .demo.d h3{font-family:var(--serif);font-style:italic;color:#e9fff0;font-weight:300;font-size:clamp(28px,5vw,52px);letter-spacing:-.03em;margin:20px 0 16px;line-height:1}
@@ -327,22 +327,6 @@
   .stage-note{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;margin-top:14px;color:var(--dim);font-size:15px}
   .stage-note b{color:var(--ink);font-weight:400;font-family:var(--sil);font-size:9px;letter-spacing:.08em;text-transform:uppercase}
   .stage-note a{color:var(--hot);text-decoration:none;border-bottom:1px dashed var(--hot)}
-
-  /* ---------- 03 fragments ---------- */
-  .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
-  .shot{
-    position:relative;margin:0;cursor:zoom-in;overflow:hidden;background:#100b1b;
-    border:2px dashed var(--violet);box-shadow:4px 4px 0 rgba(0,0,0,.6);
-    transform:rotate(var(--r,0deg));transition:transform .25s, border-color .25s;
-  }
-  .shot:hover{transform:rotate(0) translateY(-3px);border-color:var(--hot)}
-  .shot img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.95)}
-  .shot figcaption{
-    padding:8px 10px;font-family:var(--hand);font-size:17px;color:#e6dcff;line-height:1.15;
-    border-top:1px dashed rgba(169,123,255,.4);
-  }
-  .shot figcaption span{display:block;font-family:var(--type);font-size:10px;letter-spacing:.08em;
-    text-transform:uppercase;color:var(--dim-2);margin-top:3px}
 
   /* ---------- interlude : the found painting ---------- */
   .interlude{padding:0;border-top:2px solid #000;border-bottom:2px solid #000;background:#07060b;position:relative}
@@ -572,6 +556,9 @@
   .foot-bottom a{color:var(--dim-2);text-decoration:none}
   .foot-bottom a:hover{color:var(--hot)}
 
+  /* NOTE: the Fragments section is switched off for now. SITE.shots is ignored
+     and the lightbox gallery is built from SITE.photos alone. */
+
   /* ---------- lightbox ---------- */
   .lb{
     position:fixed;inset:0;z-index:120;background:rgba(6,4,11,.94);backdrop-filter:blur(6px);
@@ -620,7 +607,6 @@
     <nav>
       <a href="#work">photographs</a>
       <a href="#lab">site lab</a>
-      <a href="#fragments">fragments</a>
       <a href="#writing">poems</a>
       <a href="#services">work w/ me</a>
       <a href="#web">the web ♡</a>
@@ -686,7 +672,7 @@
     <span class="sec-num">02</span>
     <div>
       <h2>the site <em>lab</em></h2>
-      <p>Four directions I can build in. Each one is a live page, not a mockup — what you see is what you get.</p>
+      <p>Four directions I can build in. Each one is a live page, not a mockup. What you see is what you get.</p>
     </div>
   </div>
 
@@ -708,7 +694,7 @@
         <div class="img"></div>
         <div class="top"><span>Aperture</span><span>Portfolio 2026</span><span>Work / About / Contact</span></div>
         <h3>Light,<br><em>held still.</em></h3>
-        <div class="bot"><span>Frames 01 — 48</span><span>Shot on 35mm</span></div>
+        <div class="bot"><span>Frames 01 to 48</span><span>Shot on 35mm</span></div>
       </div>
 
       <div class="demo b" data-demo="b">
@@ -722,7 +708,7 @@
         <div class="top"><span>Gridline</span><span>Studio</span><span>Index</span></div>
         <div class="big">
           <h3>Built<br>to be<br>used.</h3>
-          <span>01 — Homes<br>02 — Studios<br>03 — Shops</span>
+          <span>01 Homes<br>02 Studios<br>03 Shops</span>
         </div>
         <ul>
           <li><b>House on 9th</b><em>2025</em></li>
@@ -745,21 +731,9 @@
   </div>
 
   <div class="stage-note">
-    <p id="demo-desc" style="margin:0"><b>Aperture</b> — image-led, almost nothing else. For photographers who want their work to do the talking.</p>
+    <p id="demo-desc" style="margin:0"><b>Aperture</b>: image-led, almost nothing else. For photographers who want their work to do the talking.</p>
     <p style="margin:0"><a href="#contact">take this design as a template →</a></p>
   </div>
-</section>
-
-<!-- ============ 03 FRAGMENTS ============ -->
-<section id="fragments">
-  <div class="sec-head reveal">
-    <span class="sec-num">03</span>
-    <div>
-      <h2>frag<em>ments</em></h2>
-      <p>Screenshots and small observations — things I noticed on the web, good and bad.</p>
-    </div>
-  </div>
-  <div class="shots" id="shot-grid"></div>
 </section>
 
 <!-- ============ INTERLUDE ============ -->
@@ -776,7 +750,7 @@
 <!-- ============ 04 WRITING ============ -->
 <section id="writing" class="paper-sec">
   <div class="sec-head reveal">
-    <span class="sec-num">04</span>
+    <span class="sec-num">03</span>
     <div>
       <h2>po<em>ems</em></h2>
       <p>Writing lives here too. Pick a title on the left.</p>
@@ -791,7 +765,7 @@
 <!-- ============ 05 SERVICES ============ -->
 <section id="services">
   <div class="sec-head reveal">
-    <span class="sec-num">05</span>
+    <span class="sec-num">04</span>
     <div>
       <h2>work with <em>me</em></h2>
       <p>I build small, fast, secure websites for people who have something to show. Fixed scope, fixed price, no mystery invoices.</p>
@@ -803,7 +777,7 @@
   <div class="template-offer reveal">
     <div>
       <h4>not ready for a custom build?</h4>
-      <p>Take any design from the Site Lab as a template — plain, commented HTML and CSS, yours to own and edit. Delivered in 48 hours.</p>
+      <p>Take any design from the Site Lab as a template: plain, commented HTML and CSS, yours to own and edit. Delivered in 48 hours.</p>
     </div>
     <a class="btn primary" id="template-mail" href="#contact"><span>ask about a template</span><span class="arw">→</span></a>
   </div>
@@ -812,7 +786,7 @@
     <div class="step"><em>01</em><h5>talk</h5><p>Thirty minutes, free. What you need, what you don't.</p></div>
     <div class="step"><em>02</em><h5>scope</h5><p>One page. What's included, what it costs, when it lands.</p></div>
     <div class="step"><em>03</em><h5>build</h5><p>Half payment up front. Progress shown as real pages, not mockups.</p></div>
-    <div class="step"><em>04</em><h5>hand over</h5><p>Yours to own — code, domain, accounts. Then the Care Plan if you want it.</p></div>
+    <div class="step"><em>04</em><h5>hand over</h5><p>Yours to own: code, domain, accounts. Then the Care Plan if you want it.</p></div>
   </div>
 
   <details class="faq">
@@ -825,23 +799,23 @@
   </details>
   <details class="faq">
     <summary>do you do the recurring stuff?</summary>
-    <p>Yes — that's the Care Plan. Hosting oversight, backups, updates, security checks and small edits each month. It's the part most small businesses actually need, because a site nobody maintains is a liability.</p>
+    <p>Yes, that's the Care Plan. Hosting oversight, backups, updates, security checks and small edits each month. It's the part most small businesses actually need, because a site nobody maintains is a liability.</p>
   </details>
 </section>
 
 <!-- ============ 06 THE WEB ============ -->
 <section id="web">
   <div class="sec-head reveal">
-    <span class="sec-num">06</span>
+    <span class="sec-num">05</span>
     <div>
       <h2>the <em>web</em></h2>
-      <p>everywhere else i am on the internet, strung together with thread. hover a node to light it up — click to open it in a new tab.</p>
+      <p>everywhere else i am on the internet, strung together with thread. hover a node to light it up; click to open it in a new tab.</p>
     </div>
     <div class="right"><p class="mono" style="color:var(--dim-2)">five nodes · one girl</p></div>
   </div>
 
   <div class="constel win reveal">
-    <div class="win-bar"><b>✧ constellation.exe — other places</b><span class="dots"><i>_</i><i>□</i><i>×</i></span></div>
+    <div class="win-bar"><b>✧ constellation.exe: other places</b><span class="dots"><i>_</i><i>□</i><i>×</i></span></div>
     <div class="cstage" id="cstage">
       <svg class="threads" id="threads" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg>
       <div class="annot a1" aria-hidden="true">stars glazed in silk white.<br>stars glaring evil light.</div>
@@ -861,7 +835,7 @@
 <!-- ============ 07 CONTACT / GUESTBOOK ============ -->
 <section id="contact" style="padding-bottom:clamp(40px,6vw,80px)">
   <div class="win">
-    <div class="win-bar"><b>♥ guestbook.exe — say hi</b><span class="dots"><i>_</i><i>□</i><i>×</i></span></div>
+    <div class="win-bar"><b>♥ guestbook.exe: say hi</b><span class="dots"><i>_</i><i>□</i><i>×</i></span></div>
     <div class="gb-body">
       <h2>sign the <em>guestbook</em></h2>
       <p>Tell me what you're building, or what you're stuck on. I answer every message.</p>
@@ -901,7 +875,7 @@
   <div class="netstrip" id="netstrip"><b>♡ my other places ♡</b></div>
   <div class="foot-bottom">
     <span id="foot-left">© Sage Evergarden 2026</span>
-    <span id="foot-updated">last updated —</span>
+    <span id="foot-updated">last updated</span>
     <span>made with notepad &amp; spite <a href="#top">↑ back to top</a></span>
   </div>
 </footer>
@@ -930,13 +904,13 @@
   var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
 
   /* ---------- fill owner copy ---------- */
-  document.title = (o.name || 'Sage Evergarden') + ' — ' + (o.role || '');
+  document.title = (o.name || 'Sage Evergarden') + ' · ' + (o.role || '');
   $('#mono').textContent = o.initials || 'SE';
   $('#owner-name').textContent = o.name || 'Sage Evergarden';
   $('#blurb').textContent = o.blurb || '';
   if (o.aka) $('#aka').textContent = o.aka;
   if (o.epigraph){ $('#epigraph').textContent = o.epigraph; }
-  if (o.epigraphBy){ $('#epigraph-by').textContent = '— ' + o.epigraphBy; }
+  if (o.epigraphBy){ $('#epigraph-by').textContent = o.epigraphBy; }
   $('#foot-left').textContent = '© ' + (o.name||'Sage Evergarden') + ' ' + new Date().getFullYear();
   var mail = o.email || 'sage31evergarden@gmail.com';
   $('#mail-link').textContent = mail;
@@ -993,7 +967,7 @@
       return el;
     }
 
-    /* chords between neighbours — the outer web */
+    /* chords between neighbours: the outer web */
     for (var i = 0; i < web.length; i++){
       var a = P(web[i]), b = P(web[(i + 1) % web.length]);
       mk('M' + a[0].toFixed(1) + ' ' + a[1].toFixed(1) + ' L' + b[0].toFixed(1) + ' ' + b[1].toFixed(1), 'fine');
@@ -1080,7 +1054,7 @@
   /* last updated */
   if (o.updated){
     var ud = new Date(o.updated + 'T12:00:00');
-    if (!isNaN(ud)) $('#foot-updated').textContent = 'last updated — ' + ud.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' }).toLowerCase();
+    if (!isNaN(ud)) $('#foot-updated').textContent = 'last updated: ' + ud.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' }).toLowerCase();
   }
 
   /* ---------- visitor counter (per browser, honest) ---------- */
@@ -1148,9 +1122,9 @@
   if (photos.length){
     var nEdits = photos.filter(function(p){ return p && p.group === 'edits'; }).length;
     var nPhotos = photos.length - nEdits;
-    $('#photo-count').textContent = nPhotos + ' photographs and ' + nEdits + ' edits, hung in columns — day at the top, dream at the bottom. Click any frame.';
+    $('#photo-count').textContent = nPhotos + ' photographs and ' + nEdits + ' edits, hung in columns: day at the top, dream at the bottom. Click any frame.';
   } else {
-    $('#photo-count').textContent = 'Placeholder frames for now — add yours in content.js. Click any one to open it.';
+    $('#photo-count').textContent = 'Placeholder frames for now: add yours in content.js. Click any one to open it.';
   }
 
   /* ---------- filter chips for the wall ---------- */
@@ -1175,32 +1149,13 @@
     });
   }
 
-  /* ---------- fragments ---------- */
-  var shots = (S.shots || []);
-  var shotGrid = $('#shot-grid');
-  var shotCount = Math.max(shots.length, 6);
-  for (var j = 0; j < shotCount; j++){
-    var sh = shots[j] || null;
-    var ssrc = (sh && sh.src) ? sh.src : art(100 + j, 0.75);
-    var stitle = (sh && sh.title) || ('Fragment ' + String(j + 1).padStart(2, '0'));
-    var scap = (sh && sh.caption) || 'screenshot placeholder';
-    var sf = document.createElement('figure');
-    sf.className = 'shot';
-    sf.dataset.idx = gallery.length;
-    sf.style.setProperty('--r', (TILT[j % TILT.length] * 0.7) + 'deg');
-    sf.innerHTML = '<img loading="lazy" alt="' + stitle.replace(/"/g,'') + '" src="' + ssrc + '">'
-      + '<figcaption>' + stitle + '<span>' + scap + '</span></figcaption>';
-    shotGrid.appendChild(sf);
-    gallery.push({ src: ssrc, title: stitle, caption: scap });
-  }
-
   /* ---------- lightbox ---------- */
   var lb = $('#lb'), lbImg = $('#lb-img'), lbCap = $('#lb-cap'), cur = 0;
   function openLb(i){
     cur = (i + gallery.length) % gallery.length;
     var g = gallery[cur];
     lbImg.src = g.src; lbImg.alt = g.title;
-    lbCap.innerHTML = '<b>' + g.title + '</b> — ' + g.caption + ' &nbsp;·&nbsp; ' + (cur+1) + ' / ' + gallery.length;
+    lbCap.innerHTML = '<b>' + g.title + '</b> · ' + g.caption + ' &nbsp;·&nbsp; ' + (cur+1) + ' / ' + gallery.length;
     lb.classList.add('on');
   }
   function closeLb(){ lb.classList.remove('on'); }
@@ -1220,10 +1175,10 @@
 
   /* ---------- lab tabs ---------- */
   var DESCS = {
-    a: '<b>Aperture</b> — image-led, almost nothing else. For photographers who want their work to do the talking.',
-    b: '<b>Verso</b> — paper, serif, a poem that gets room to breathe. For writers, journals, presses.',
-    c: '<b>Gridline</b> — swiss grid, hard type, project index. For studios, architects, workshops.',
-    d: '<b>Signal</b> — terminal green and quiet confidence. For security people, developers, technical freelancers.'
+    a: '<b>Aperture</b>: image-led, almost nothing else. For photographers who want their work to do the talking.',
+    b: '<b>Verso</b>: paper, serif, a poem that gets room to breathe. For writers, journals, presses.',
+    c: '<b>Gridline</b>: swiss grid, hard type, project index. For studios, architects, workshops.',
+    d: '<b>Signal</b>: terminal green and quiet confidence. For security people, developers, technical freelancers.'
   };
   var URLS = { a:'sageevergarden.com/aperture', b:'sageevergarden.com/verso', c:'sageevergarden.com/gridline', d:'sageevergarden.com/signal' };
   $$('.lab-tab').forEach(function(btn){
@@ -1274,7 +1229,7 @@
     e.preventDefault();
     var nm = $('#cname').value.trim(), em = $('#cmail').value.trim(), w = $('#cwhat').value.trim();
     var subject = 'guestbook / project enquiry' + (nm ? ' from ' + nm : '');
-    var body = (w || 'hi — i would like to talk about a website.') + '\n\n— ' + (nm || '') + (em ? '\n' + em : '');
+    var body = (w || 'hi, i would like to talk about a website.') + '\n\n' + (nm || '') + (em ? '\n' + em : '');
     window.location.href = 'mailto:' + mail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   });
   var tpl = $('#template-mail');

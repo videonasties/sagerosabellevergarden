@@ -31,9 +31,29 @@
   }
 
   .landing-page__enter {
-    @apply font-serif text-lg tracking-wide text-[#c8d8c6]/75 sm:text-xl;
-    @apply underline decoration-[#c8d8c6]/25 underline-offset-8;
-    @apply transition-colors duration-300 hover:text-[#eaf3e8] hover:decoration-[#c8d8c6]/70;
+    background: rgb(14 26 22 / 34%);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 2px 24px rgb(0 0 0 / 35%);
+    @apply inline-flex items-center gap-3 rounded-full border border-[#c8d8c6]/40 px-8 py-4;
+    @apply font-serif text-xl tracking-wide text-[#e2ece0] no-underline sm:text-2xl;
+    @apply transition-all duration-300 hover:border-[#c8d8c6]/90 hover:text-white;
+  }
+
+  .landing-page__enter:hover {
+    background: rgb(200 216 198 / 12%);
+  }
+
+  .landing-page__enter-arrow {
+    @apply inline-block transition-transform duration-300;
+  }
+
+  .landing-page__enter:hover .landing-page__enter-arrow {
+    transform: translateX(5px);
+  }
+
+  .landing-page__enter-note {
+    @apply font-serif text-xs tracking-[0.2em] text-[#c8d8c6]/60 sm:text-sm;
   }
 
   .forward-section {

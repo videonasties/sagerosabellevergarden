@@ -1,5 +1,5 @@
 /* ============================================================
-   content.js  —  the only file you edit to change the site.
+   content.js: the only file you edit to change the site.
 
    HOW TO ADD YOUR WORK
    1. Photos:      put files in  assets/photos/   (e.g. 01.jpg)
@@ -18,13 +18,13 @@ window.SITE = {
     place: "Minneapolis",                    /* ← your city */
     email: "sage31evergarden@gmail.com",              /* ← your email */
     blurb: "I take photographs, write poems, and build websites that feel like something.",
-    aka: "also — locksmith · security engineer · resident of dinkytown",
+    aka: "also: locksmith · security engineer · resident of dinkytown",
     availability: "Open for 2 site builds this season",
     updated: "2026-12-30",               /* ← bump this when you edit */
 
     /* quoted on the constellation card (from sagerosabell.com) */
     epigraph: "\u201ctraced in a wet sand her name in perfect cursive. a love letter to the crescent moon.\u201d",
-    epigraphBy: "pig destroyer, hyperviolet \u2014 found on sagerosabell.com",
+    epigraphBy: "pig destroyer, hyperviolet · found on sagerosabell.com",
 
     /* the little "currently" box in the hero */
     now: {
@@ -35,7 +35,7 @@ window.SITE = {
     },
   },
 
-  /* little pixel badges under the hero — edit freely */
+  /* little pixel badges under the hero, edit freely */
   blinkies: [
     "girlblogger",
     "web design 4 ever",
@@ -48,8 +48,8 @@ window.SITE = {
 
   /* ---- THE WEB ----------------------------------------------------
      Your other places on the internet, plotted on the constellation.
-     x / y are percentages of the map (0–100): x = left→right, y = top→bottom.
-     Keep nodes away from the middle (50 / 50) — that's the lens.
+     x / y are percentages of the map (0-100): x = left→right, y = top→bottom.
+     Keep nodes away from the middle (50 / 50); that's the lens.
      ---------------------------------------------------------------- */
   web: [
     { name: "sagerosabell.neocities.org", url: "https://sagerosabell.neocities.org", tag: "oldest & fondest",   x: 24, y: 21 },
@@ -61,15 +61,15 @@ window.SITE = {
 
   /* ---- PHOTOGRAPHY ---------------------------------------- */
   photos: [
-    /* THE WALL — hung so each column reads top to bottom:
+    /* THE WALL, hung so each column reads top to bottom:
        day → dusk → night → the edits (the dream at the bottom of every column).
        CSS columns fill top-down, so the order here is the visual composition:
-       with 4 columns, items 1–5 are column one, 6–10 column two, and so on.
+       with 4 columns, items 1-5 are column one, 6-10 column two, and so on.
 
        fields:  src    full size, opens in the lightbox (1600px, assets/photos/)
                 thumb  small copy the grid loads (assets/photos/small/)
-                ratio  height ÷ width — from the real file, so nothing squashes
-                group  "photos" or "edits" — drives the filter chips
+                ratio  height ÷ width, from the real file, so nothing squashes
+                group  "photos" or "edits", drives the filter chips
     */
 
     /* ---- column 1 ------------------------------------------------------ */
@@ -80,9 +80,9 @@ window.SITE = {
     { group: "photos", ratio: 0.56, src: "assets/photos/13.jpg", thumb: "assets/photos/small/13.jpg",
       title: "low clouds", caption: "teal, after dark" },
     { group: "edits",  ratio: 0.50, src: "assets/photos/07.jpg", thumb: "assets/photos/small/07.jpg",
-      title: "the moon, softened", caption: "edit — the same frame as 03, drowned in bloom" },
+      title: "the moon, softened", caption: "edit: the same frame as 03, drowned in bloom" },
     { group: "edits",  ratio: 0.65, src: "assets/photos/16.jpg", thumb: "assets/photos/small/16.jpg",
-      title: "i'm sorry i wasn't a better person", caption: "edit — ffxiv, purple" },
+      title: "i'm sorry i wasn't a better person", caption: "edit · ffxiv, purple" },
 
     /* ---- column 2 ------------------------------------------------------ */
     { group: "photos", ratio: 0.75, src: "assets/photos/02.jpg", thumb: "assets/photos/small/02.jpg",
@@ -92,9 +92,9 @@ window.SITE = {
     { group: "photos", ratio: 0.56, src: "assets/photos/03.jpg", thumb: "assets/photos/small/03.jpg",
       title: "moon through clouds", caption: "bare branches in frame" },
     { group: "edits",  ratio: 0.56, src: "assets/photos/11.jpg", thumb: "assets/photos/small/11.jpg",
-      title: "snowfield, pink", caption: "edit — ffxiv, a word in the sky" },
+      title: "snowfield, pink", caption: "edit · ffxiv, a word in the sky" },
     { group: "edits",  ratio: 0.53, src: "assets/photos/19.jpg", thumb: "assets/photos/small/19.jpg",
-      title: "in the trees", caption: "edit — double exposure" },
+      title: "in the trees", caption: "edit · double exposure" },
 
     /* ---- column 3 ------------------------------------------------------ */
     { group: "photos", ratio: 0.75, src: "assets/photos/10.jpg", thumb: "assets/photos/small/10.jpg",
@@ -104,9 +104,9 @@ window.SITE = {
     { group: "photos", ratio: 0.59, src: "assets/photos/12.jpg", thumb: "assets/photos/small/12.jpg",
       title: "moon and spire", caption: "night" },
     { group: "edits",  ratio: 0.56, src: "assets/photos/18.jpg", thumb: "assets/photos/small/18.jpg",
-      title: "please let me feel that whirling light", caption: "edit — night village" },
+      title: "please let me feel that whirling light", caption: "edit · night village" },
     { group: "edits",  ratio: 0.52, src: "assets/photos/21.jpg", thumb: "assets/photos/small/21.jpg",
-      title: "the woods, glitched", caption: "edit — green dither" },
+      title: "the woods, glitched", caption: "edit · green dither" },
 
     /* ---- column 4 ------------------------------------------------------ */
     { group: "photos", ratio: 0.56, src: "assets/photos/04.jpg", thumb: "assets/photos/small/04.jpg",
@@ -118,13 +118,12 @@ window.SITE = {
     { group: "photos", ratio: 0.56, src: "assets/photos/14.jpg", thumb: "assets/photos/small/14.jpg",
       title: "the same moon", caption: "clouds drifting over the spire" },
     { group: "edits",  ratio: 0.56, src: "assets/photos/20.jpg", thumb: "assets/photos/small/20.jpg",
-      title: "happy birthday, painted over", caption: "edit — two characters, white paint" },
+      title: "happy birthday, painted over", caption: "edit · two characters, white paint" },
   ],
 
-  /* ---- SCREENSHOTS / FRAGMENTS ---------------------------- */
-  shots: [
-    /* { src: "assets/shots/01.png", title: "Warm light, bad UI", caption: "what I noticed" } */
-  ],
+  /* ---- SCREENSHOTS: the fragments section is switched off for now.
+     Anything listed here is ignored until that section comes back. ---- */
+  shots: [],
 
   /* ---- WRITING (POETRY) ----------------------------------- */
   poems: [
