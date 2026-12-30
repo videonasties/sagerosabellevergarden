@@ -125,7 +125,8 @@ window.SITE = {
      Anything listed here is ignored until that section comes back. ---- */
   shots: [],
 
-  /* ---- WRITING (POETRY) ----------------------------------- */
+  /* ---- WRITING (POETRY): the poems section is switched off for now.
+     This list is kept as-is and is ignored until the section comes back. ---- */
   poems: [
     {
       title: "First poem goes here",
