@@ -209,5 +209,14 @@ window.SITE = {
         "This is the recurring one"
       ]
     }
-  ]
+  ],
+
+  /* ---- CONTACT FORM (guestbook) ---------------------------- */
+  contact: {
+    /* paste a web3forms access key here (free at web3forms.com, they email it to you)
+       and the "send it" button posts the message straight to your inbox. while it is
+       empty, the button opens the visitor's mail app with the message written to
+       owner.email (and offers a gmail link if nothing opens). */
+    web3formsKey: ""
+  }
 };

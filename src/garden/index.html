@@ -490,6 +490,8 @@
   }
   .submit:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #000;background:var(--hot)}
   .gb-alt{font-family:var(--type);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim-2)}
+  .gb-note{grid-column:1/-1;margin:2px 0 0;font-family:var(--type);font-size:12.5px;letter-spacing:.02em;color:var(--acid);min-height:1.2em}
+  .gb-note a{color:var(--ice)}
   .gb-alt a{color:var(--ink);text-decoration:none;border-bottom:1px dashed var(--hot)}
 
   /* ---------- under construction + footer ---------- */
@@ -811,6 +813,7 @@
           <button class="submit" type="submit"><span>send it ♡</span></button>
           <span class="gb-alt">or email directly: <a id="mail-link" href="mailto:sage31evergarden@gmail.com">sage31evergarden@gmail.com</a></span>
         </div>
+        <p class="gb-note" id="contact-msg" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
@@ -1164,13 +1167,39 @@
     sg.appendChild(d);
   });
 
-  /* ---------- guestbook → mailto ---------- */
+  /* ---------- guestbook: send it ---------- */
+  var gbMsg = $('#contact-msg');
+  function gbSay(html, color){
+    if (!gbMsg) return;
+    gbMsg.innerHTML = html;
+    gbMsg.style.color = color || 'var(--acid)';
+  }
   $('#contact-form').addEventListener('submit', function(e){
     e.preventDefault();
     var nm = $('#cname').value.trim(), em = $('#cmail').value.trim(), w = $('#cwhat').value.trim();
+    if (!nm || !em || !w){ gbSay('name, email and a line about what you need, then press send it.', 'var(--hot)'); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){ gbSay('that email address looks off, check it?', 'var(--hot)'); return; }
     var subject = 'guestbook / project enquiry' + (nm ? ' from ' + nm : '');
-    var body = (w || 'hi, i would like to talk about a website.') + '\n\n' + (nm || '') + (em ? '\n' + em : '');
+    var body = w + '\n\n' + nm + '\n' + em;
+    var key = (S.contact && S.contact.web3formsKey) || '';
+    if (key){
+      gbSay('sending…', 'var(--dim)');
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ access_key: key, subject: subject, from_name: 'sageevergarden.com guestbook', name: nm, email: em, message: w })
+      }).then(function(r){ return r.json(); }).then(function(j){
+        if (j && j.success){ $('#contact-form').reset(); gbSay('sent ♡ thank you, I will answer at ' + em + '.'); }
+        else { gbSay('the form did not go through. write to <a href="mailto:' + mail + '">' + mail + '</a> instead?', 'var(--hot)'); }
+      }).catch(function(){
+        gbSay('the form did not go through. write to <a href="mailto:' + mail + '">' + mail + '</a> instead?', 'var(--hot)');
+      });
+      return;
+    }
+    var gm = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(mail)
+      + '&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     window.location.href = 'mailto:' + mail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    gbSay('opening your mail app with the message written. if nothing opens, <a href="' + gm + '" target="_blank" rel="noopener">send it from gmail</a>, or write to <a href="mailto:' + mail + '">' + mail + '</a>.', 'var(--dim-2)');
   });
   var tpl = $('#template-mail');
   if (tpl) tpl.href = 'mailto:' + mail + '?subject=' + encodeURIComponent('site lab template enquiry');
